@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_adb20211201",
+  "package": "alibabacloud-adb20211201",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_adb20211201 للغة APL",
+  "description": "مكتبة alibabacloud_adb20211201 للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_adb20211201.",
+  "entry": "alibabacloud_adb20211201_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-adb20211201"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_adb20211201"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_adb20211201"
+}
